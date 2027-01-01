@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_label">RateWatch</string>
+    <string name="tab_watch">Rates</string>
+    <string name="tab_strength">Strength</string>
+    <string name="tab_alerts">Alerts</string>
+    <string name="tab_settings">Settings</string>
+    <string name="back">Back</string>
+    <string name="refresh">Check rates now</string>
+    <string name="add_pair">Add pair</string>
+    <string name="add_alert">Add alert</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="remove_pair">Remove pair</string>
+    <string name="edit_alert">Edit alert</string>
+    <string name="base_currency">Watch this currency</string>
+    <string name="quote_currency">Priced in</string>
+    <string name="swap">Swap currencies</string>
+    <string name="search_currency">Search currency</string>
+    <string name="no_rate">No rate yet</string>
+    <string name="one_day">1 day: %1$s</string>
+    <string name="no_rates_yet">No rates yet. Connect to the internet and check again.</string>
+    <string name="checking">Checking rates…</string>
+    <string name="rates_from">Rates from %1$s, dated %2$s. Last checked %3$s.</string>
+    <string name="disclaimer">These are reference rates. Banks and remittance shops will quote a different rate.</string>
+    <string name="er_credit">Rates By Exchange Rate API</string>
+    <string name="check_failed">The last check did not get new rates (%1$s). Showing the saved ones.</string>
+    <string name="check_overdue">The phone has delayed the background checks. Alerts may be late.</string>
+    <string name="battery_settings">Battery settings</string>
+    <string name="notifications_off">Notifications are off, so alerts cannot reach you.</string>
+    <string name="turn_on">Turn on</string>
+    <string name="days_7">7 days</string>
+    <string name="days_30">30 days</string>
+    <string name="days_90">90 days</string>
+    <string name="days_365">1 year</string>
+    <string name="days_1">1 day</string>
+    <string name="high">High</string>
+    <string name="low">Low</string>
+    <string name="change">Change</string>
+    <string name="chart_description">Chart of %1$s from %2$s to %3$s</string>
+    <string name="chart_unavailable">The chart could not be loaded.</string>
+    <string name="strength_intro">Average change of each currency against all the others shown here.</string>
+    <string name="strength_waiting">There is not enough rate history for this period yet.</string>
+    <string name="grid_title">Pair by pair</string>
+    <string name="grid_intro">How much the currency on the left changed against the one on top.</string>
+    <string name="alerts_empty">No alerts yet. Add one to be told when a currency rises or falls.</string>
+    <string name="kind_rises_to">Rises to a rate</string>
+    <string name="kind_falls_to">Falls to a rate</string>
+    <string name="kind_up">Rises by percent</string>
+    <string name="kind_down">Falls by percent</string>
+    <string name="kind_moves">Moves by percent, either way</string>
+    <string name="rule_rises_to">Rises to %1$s</string>
+    <string name="rule_falls_to">Falls to %1$s</string>
+    <string name="rule_up">Rises %1$s within %2$s</string>
+    <string name="rule_down">Falls %1$s within %2$s</string>
+    <string name="rule_moves">Moves %1$s within %2$s</string>
+    <string name="rule_once">Once</string>
+    <string name="rule_repeat">Every time</string>
+    <string name="tell_me_when">Tell me when it</string>
+    <string name="target_rate">Target rate</string>
+    <string name="percent">Percent</string>
+    <string name="within">Within</string>
+    <string name="repeat">Keep alerting me</string>
+    <string name="repeat_help">Off: the alert switches itself off after the first time.</string>
+    <string name="current_rate">Now: %1$s</string>
+    <string name="fixed_pair">These two currencies are held at a fixed rate to the dollar, so this alert will almost never fire.</string>
+    <string name="already_there">The rate is already there, so you will be alerted at the next check.</string>
+    <string name="enter_number">Enter a number above zero.</string>
+    <string name="same_currency">Choose two different currencies.</string>
+    <string name="history">Sent alerts</string>
+    <string name="alert_on">Alert on or off</string>
+    <string name="check_every">Check rates every</string>
+    <string name="hours">%1$s h</string>
+    <string name="check_every_help">Android decides the exact moment and may wait longer to save battery.</string>
+    <string name="hourly_rates">Hourly rates (optional)</string>
+    <string name="hourly_help">The built-in sources update about once a day. For hourly rates, enter your own App ID from openexchangerates.org. Percent alerts then start once enough hourly history has been collected.</string>
+    <string name="app_id">App ID</string>
+    <string name="reliable_alerts">Dependable alerts</string>
+    <string name="reliable_help">Some phones, such as Samsung, Xiaomi, Huawei and Oppo, stop apps in the background. Set RateWatch to unrestricted battery use, and allow autostart if your phone has it.</string>
+    <string name="send_test">Send a test alert</string>
+    <string name="theme">Appearance</string>
+    <string name="theme_system">Phone setting</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="about">About</string>
+    <string name="privacy">Everything stays on this phone. No account, ads or tracking.</string>
+    <string name="sources">Rate sources: Frankfurter, with ExchangeRate-API as backup.</string>
+    <string name="contact">Contact developer</string>
+    <string name="channel_rises">Currency rises</string>
+    <string name="channel_falls">Currency falls</string>
+    <string name="notify_rose">%1$s rose</string>
+    <string name="notify_fell">%1$s fell</string>
+    <string name="notify_target">%1$s. Your target was %2$s.</string>
+    <string name="notify_change">%1$s. That is %2$s from %3$s on %4$s.</string>
+    <string name="test_title">Test alert</string>
+    <string name="test_text">Alerts from RateWatch will look like this.</string>
+    <string name="key_not_working">Open Exchange Rates did not accept this App ID or did not answer, so daily rates are being used.</string>
+    <string name="about_app">About the app</string>
+    <string name="about_link">What the app can and cannot do</string>
+    <string name="about_what">RateWatch follows exchange rates and tells you when a currency rises or falls.</string>
+    <string name="can_title">What it can do</string>
+    <string name="cannot_title">What it cannot do</string>
+    <string name="years_5">5 years</string>
+    <string name="period">From %1$s to %2$s.</string>
+    <string name="past_unavailable">The older rates could not be loaded. Check your internet connection, then open this period again.</string>
+    <string name="drag_hint">Press and hold a pair, then drag it to change the order.</string>
+    <string name="move_up">Move up</string>
+    <string name="move_down">Move down</string>
+    <string name="show_first">Show this pair first</string>
+    <string name="show_as">Show as %1$s</string>
+    <string-array name="about_can">
+        <item>Show rates between %1$s currencies, in both directions, with the date of each rate.</item>
+        <item>Draw a chart of any pair over 7, 30 or 90 days, 1 year or 5 years.</item>
+        <item>Rank your currencies from strongest to weakest and compare them pair by pair, over 1 day up to 5 years.</item>
+        <item>Put the pairs you care about first: press, hold and drag them.</item>
+        <item>Alert you when a currency rises or falls to a rate you choose.</item>
+        <item>Alert you when a currency rises or falls by a percentage within 1, 7 or 30 days.</item>
+        <item>Check rates while the app is closed, about every 1 to 12 hours as you choose.</item>
+        <item>Show the last saved rates when you are offline.</item>
+    </string-array>
+    <string-array name="about_cannot">
+        <item>Show live, second by second prices. The built-in sources update about once a day, or hourly with your own Open Exchange Rates App ID.</item>
+        <item>Promise an alert at an exact moment. It needs internet, and your phone may delay checks to save battery. If you force stop the app, checks stop until you open it again.</item>
+        <item>Tell you what a bank or remittance shop will pay. Their rates and fees differ from these reference rates.</item>
+        <item>Send, exchange or trade money.</item>
+        <item>Predict where a rate is going or give financial advice.</item>
+        <item>Give useful alerts on currencies fixed to each other, such as USD and SAR, because that rate hardly ever moves.</item>
+        <item>Follow crypto, gold or shares.</item>
+        <item>Back up your alerts or copy them to another phone. Removing the app deletes them.</item>
+    </string-array>
+</resources>

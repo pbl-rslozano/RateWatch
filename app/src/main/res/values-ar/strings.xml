@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_label">RateWatch</string>
+    <string name="tab_watch">الأسعار</string>
+    <string name="tab_strength">القوة</string>
+    <string name="tab_alerts">التنبيهات</string>
+    <string name="tab_settings">الإعدادات</string>
+    <string name="back">رجوع</string>
+    <string name="refresh">تحديث الأسعار الآن</string>
+    <string name="add_pair">إضافة زوج</string>
+    <string name="add_alert">إضافة تنبيه</string>
+    <string name="save">حفظ</string>
+    <string name="cancel">إلغاء</string>
+    <string name="delete">حذف</string>
+    <string name="remove_pair">إزالة الزوج</string>
+    <string name="edit_alert">تعديل التنبيه</string>
+    <string name="base_currency">راقب هذه العملة</string>
+    <string name="quote_currency">مسعّرة بـ</string>
+    <string name="swap">تبديل العملتين</string>
+    <string name="search_currency">ابحث عن عملة</string>
+    <string name="no_rate">لا يوجد سعر بعد</string>
+    <string name="one_day">يوم واحد: %1$s</string>
+    <string name="no_rates_yet">لا توجد أسعار بعد. اتصل بالإنترنت وحاول مجددًا.</string>
+    <string name="checking">جارٍ تحديث الأسعار…</string>
+    <string name="rates_from">الأسعار من %1$s بتاريخ %2$s. آخر تحديث %3$s.</string>
+    <string name="disclaimer">هذه أسعار مرجعية. أسعار البنوك ومحلات التحويل تختلف عنها.</string>
+    <string name="er_credit">Rates By Exchange Rate API</string>
+    <string name="check_failed">لم يحصل آخر تحديث على أسعار جديدة (%1$s). تُعرض الأسعار المحفوظة.</string>
+    <string name="check_overdue">أخّر الهاتف التحديثات في الخلفية. قد تتأخر التنبيهات.</string>
+    <string name="battery_settings">إعدادات البطارية</string>
+    <string name="notifications_off">الإشعارات متوقفة، لذلك لن تصلك التنبيهات.</string>
+    <string name="turn_on">تشغيل</string>
+    <string name="days_7">7 أيام</string>
+    <string name="days_30">30 يومًا</string>
+    <string name="days_90">90 يومًا</string>
+    <string name="days_365">سنة</string>
+    <string name="days_1">يوم</string>
+    <string name="high">الأعلى</string>
+    <string name="low">الأدنى</string>
+    <string name="change">التغير</string>
+    <string name="chart_description">رسم بياني لزوج %1$s من %2$s إلى %3$s</string>
+    <string name="chart_unavailable">تعذر تحميل الرسم البياني.</string>
+    <string name="strength_intro">متوسط تغير كل عملة مقابل جميع العملات الأخرى المعروضة هنا.</string>
+    <string name="strength_waiting">لا يوجد سجل أسعار كافٍ لهذه الفترة بعد.</string>
+    <string name="grid_title">زوجًا بزوج</string>
+    <string name="grid_intro">مقدار تغير عملة الصف مقابل عملة العمود.</string>
+    <string name="alerts_empty">لا توجد تنبيهات بعد. أضف تنبيهًا ليصلك إشعار عند ارتفاع عملة أو انخفاضها.</string>
+    <string name="kind_rises_to">ترتفع إلى سعر</string>
+    <string name="kind_falls_to">تنخفض إلى سعر</string>
+    <string name="kind_up">ترتفع بنسبة</string>
+    <string name="kind_down">تنخفض بنسبة</string>
+    <string name="kind_moves">تتحرك بنسبة في أي اتجاه</string>
+    <string name="rule_rises_to">ترتفع إلى %1$s</string>
+    <string name="rule_falls_to">تنخفض إلى %1$s</string>
+    <string name="rule_up">ترتفع %1$s خلال %2$s</string>
+    <string name="rule_down">تنخفض %1$s خلال %2$s</string>
+    <string name="rule_moves">تتحرك %1$s خلال %2$s</string>
+    <string name="rule_once">مرة واحدة</string>
+    <string name="rule_repeat">كل مرة</string>
+    <string name="tell_me_when">نبّهني عندما</string>
+    <string name="target_rate">السعر المستهدف</string>
+    <string name="percent">النسبة المئوية</string>
+    <string name="within">خلال</string>
+    <string name="repeat">استمر في تنبيهي</string>
+    <string name="repeat_help">عند الإيقاف: يتوقف التنبيه تلقائيًا بعد المرة الأولى.</string>
+    <string name="current_rate">الآن: %1$s</string>
+    <string name="fixed_pair">سعر هاتين العملتين مثبت مقابل الدولار، لذلك لن يعمل هذا التنبيه تقريبًا.</string>
+    <string name="already_there">السعر وصل بالفعل، لذلك سيصلك التنبيه عند التحديث القادم.</string>
+    <string name="enter_number">أدخل رقمًا أكبر من صفر.</string>
+    <string name="same_currency">اختر عملتين مختلفتين.</string>
+    <string name="history">التنبيهات المرسلة</string>
+    <string name="alert_on">تشغيل التنبيه أو إيقافه</string>
+    <string name="check_every">تحديث الأسعار كل</string>
+    <string name="hours">%1$s س</string>
+    <string name="check_every_help">يحدد أندرويد الوقت الفعلي وقد يؤخره لتوفير البطارية.</string>
+    <string name="hourly_rates">أسعار كل ساعة (اختياري)</string>
+    <string name="hourly_help">تتحدث المصادر المدمجة مرة واحدة يوميًا تقريبًا. للحصول على أسعار كل ساعة، أدخل App ID الخاص بك من openexchangerates.org. تبدأ تنبيهات النسبة بعد جمع سجل كافٍ.</string>
+    <string name="app_id">App ID</string>
+    <string name="reliable_alerts">تنبيهات موثوقة</string>
+    <string name="reliable_help">بعض الهواتف مثل سامسونج وشاومي وهواوي وأوبو توقف التطبيقات في الخلفية. اجعل استخدام البطارية لتطبيق RateWatch غير مقيد، واسمح بالتشغيل التلقائي إن وُجد.</string>
+    <string name="send_test">إرسال تنبيه تجريبي</string>
+    <string name="theme">المظهر</string>
+    <string name="theme_system">إعداد الهاتف</string>
+    <string name="theme_light">فاتح</string>
+    <string name="theme_dark">داكن</string>
+    <string name="about">حول التطبيق</string>
+    <string name="privacy">كل شيء يبقى على هذا الهاتف. لا حساب ولا إعلانات ولا تتبع.</string>
+    <string name="sources">مصادر الأسعار: Frankfurter، مع ExchangeRate-API كمصدر احتياطي.</string>
+    <string name="contact">التواصل مع المطور</string>
+    <string name="channel_rises">ارتفاع العملات</string>
+    <string name="channel_falls">انخفاض العملات</string>
+    <string name="notify_rose">ارتفع %1$s</string>
+    <string name="notify_fell">انخفض %1$s</string>
+    <string name="notify_target">%1$s. هدفك كان %2$s.</string>
+    <string name="notify_change">%1$s. التغير %2$s من %3$s بتاريخ %4$s.</string>
+    <string name="test_title">تنبيه تجريبي</string>
+    <string name="test_text">ستظهر تنبيهات RateWatch بهذا الشكل.</string>
+    <string name="key_not_working">لم يقبل Open Exchange Rates هذا الـ App ID أو لم يستجب، لذلك تُستخدم الأسعار اليومية.</string>
+    <string name="about_app">عن التطبيق</string>
+    <string name="about_link">ما يستطيع التطبيق فعله وما لا يستطيع</string>
+    <string name="about_what">يتابع RateWatch أسعار الصرف وينبهك عند ارتفاع عملة أو انخفاضها.</string>
+    <string name="can_title">ما يستطيع فعله</string>
+    <string name="cannot_title">ما لا يستطيع فعله</string>
+    <string name="years_5">5 سنوات</string>
+    <string name="period">من %1$s إلى %2$s.</string>
+    <string name="past_unavailable">تعذر تحميل الأسعار القديمة. تحقق من اتصالك بالإنترنت ثم افتح هذه الفترة مجددًا.</string>
+    <string name="drag_hint">اضغط مطولًا على زوج ثم اسحبه لتغيير الترتيب.</string>
+    <string name="move_up">نقل إلى أعلى</string>
+    <string name="move_down">نقل إلى أسفل</string>
+    <string name="show_first">عرض هذا الزوج أولًا</string>
+    <string name="show_as">عرض كـ %1$s</string>
+    <string-array name="about_can">
+        <item>عرض الأسعار بين %1$s عملة في الاتجاهين مع تاريخ كل سعر.</item>
+        <item>رسم بياني لأي زوج خلال 7 أو 30 أو 90 يومًا أو سنة أو 5 سنوات.</item>
+        <item>ترتيب عملاتك من الأقوى إلى الأضعف ومقارنتها زوجًا بزوج، من يوم واحد حتى 5 سنوات.</item>
+        <item>وضع الأزواج التي تهمك أولًا: اضغط مطولًا ثم اسحب.</item>
+        <item>تنبيهك عندما ترتفع عملة أو تنخفض إلى سعر تختاره.</item>
+        <item>تنبيهك عندما ترتفع عملة أو تنخفض بنسبة معينة خلال يوم أو 7 أيام أو 30 يومًا.</item>
+        <item>تحديث الأسعار والتطبيق مغلق، كل 1 إلى 12 ساعة تقريبًا حسب اختيارك.</item>
+        <item>عرض آخر الأسعار المحفوظة عند عدم الاتصال بالإنترنت.</item>
+    </string-array>
+    <string-array name="about_cannot">
+        <item>عرض أسعار لحظية. تتحدث المصادر المدمجة مرة واحدة يوميًا تقريبًا، أو كل ساعة باستخدام App ID الخاص بك من Open Exchange Rates.</item>
+        <item>ضمان وصول التنبيه في لحظة محددة. يحتاج التطبيق إلى الإنترنت، وقد يؤخر هاتفك التحديثات لتوفير البطارية. إذا أوقفت التطبيق إجباريًا فلن تعمل التحديثات حتى تفتحه مجددًا.</item>
+        <item>معرفة السعر الذي سيدفعه البنك أو محل التحويل. تختلف أسعارهم ورسومهم عن هذه الأسعار المرجعية.</item>
+        <item>إرسال الأموال أو صرفها أو تداولها.</item>
+        <item>توقع اتجاه الأسعار أو تقديم نصائح مالية.</item>
+        <item>تقديم تنبيهات مفيدة لعملتين مثبتتين ببعضهما، مثل الدولار والريال السعودي، لأن سعرهما لا يتحرك تقريبًا.</item>
+        <item>متابعة العملات الرقمية أو الذهب أو الأسهم.</item>
+        <item>حفظ نسخة احتياطية من تنبيهاتك أو نقلها إلى هاتف آخر. حذف التطبيق يحذفها.</item>
+    </string-array>
+</resources>
