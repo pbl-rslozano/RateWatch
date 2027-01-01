@@ -13,7 +13,6 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringArrayResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
-import com.rslozano.ratewatch.BuildConfig
 import com.rslozano.ratewatch.R
 import com.rslozano.ratewatch.core.CURRENCIES
 
@@ -32,8 +31,7 @@ fun AboutScreen() {
         HorizontalDivider(Modifier.padding(top = 12.dp))
         Note(stringResource(R.string.privacy))
         Note(stringResource(R.string.sources))
-        if (BuildConfig.CONTACT_EMAIL.isNotEmpty())
-            TextButton({ links.openUri("mailto:${BuildConfig.CONTACT_EMAIL}?subject=rsL%20RateWatch") }) { Text(stringResource(R.string.contact)) }
+        TextButton({ links.openUri("https://github.com/pbl-rslozano/RateWatch/issues") }) { Text(stringResource(R.string.contact)) }
     }
 }
 

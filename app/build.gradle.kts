@@ -6,7 +6,7 @@ plugins {
     id("org.jetbrains.kotlin.plugin.serialization")
 }
 
-val buildDate = "20261231"
+val buildDate = "20270101"
 val signing = rootProject.file("keystore.properties").takeIf { it.exists() }
     ?.let { file -> Properties().apply { file.inputStream().use { load(it) } } }
 
@@ -17,11 +17,9 @@ android {
         applicationId = "com.rslozano.ratewatch"
         minSdk = 26
         targetSdk = 36
-        versionCode = 5
-        versionName = "1.3.1"
+        versionCode = 6
+        versionName = "1.3.2"
         buildConfigField("String", "BUILD_DATE", "\"$buildDate\"")
-        // Set contactEmail in ~/.gradle/gradle.properties to show a contact button on the About page.
-        buildConfigField("String", "CONTACT_EMAIL", "\"${providers.gradleProperty("contactEmail").getOrElse("")}\"")
     }
     buildFeatures { compose = true; buildConfig = true }
     signingConfigs {

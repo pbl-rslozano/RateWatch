@@ -128,6 +128,14 @@ class ScreensTest {
         shot("strength-5-years")
     }
 
+    @Test fun `contact developer opens the issues page`() {
+        tab(R.string.tab_settings)
+        compose.onNodeWithText(str(R.string.about_link)).performScrollTo().performClick()
+        compose.onNodeWithText(str(R.string.contact)).performScrollTo().performClick()
+        val opened = org.robolectric.Shadows.shadowOf(compose.activity).nextStartedActivity
+        assertEquals("https://github.com/pbl-rslozano/RateWatch/issues", opened.dataString)
+    }
+
     @Test fun `the launcher icon draws, in colour and as a one colour icon`() {
         val icon = compose.activity.getDrawable(R.mipmap.ic_launcher) as android.graphics.drawable.AdaptiveIconDrawable
         val sheet = Bitmap.createBitmap(1296, 432, Bitmap.Config.ARGB_8888)

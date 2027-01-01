@@ -6,6 +6,9 @@ RateWatch is an Android app that watches the currency pairs you care about, show
 
 *The rates in these screenshots are made-up examples.*
 
+## Download
+Get the APK from the [latest release](https://github.com/pbl-rslozano/RateWatch/releases/latest) and open it on your phone. Android will ask you to allow installing apps from your browser or file manager.
+
 ## Features
 - **Rates:** follow your own list of pairs from 39 currencies, and press, hold and drag to reorder them.
 - **Charts:** see any pair over 7, 30 or 90 days, 1 year or 5 years.
@@ -19,7 +22,7 @@ RateWatch is an Android app that watches the currency pairs you care about, show
 - Rates are daily reference rates, not live trading prices, and banks and transfer shops will differ. Hourly rates are optional with your own Open Exchange Rates App ID.
 - Android may delay background checks to save battery.
 - Requires Android 8.0 or later.
-- Version 1.3.1 has been tested on simulated Android 16, not yet on a range of real phones. The Arabic text has not been reviewed by a native speaker.
+- Version 1.3.2 has been tested on simulated Android 16, not yet on a range of real phones. The Arabic text has not been reviewed by a native speaker.
 
 ## Build
 Needs JDK 21, Gradle 9.8.1 and Android SDK platform 37.1. Kotlin, Jetpack Compose and WorkManager.
