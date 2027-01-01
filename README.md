@@ -7,7 +7,9 @@ RateWatch is an Android app that watches the currency pairs you care about, show
 *The rates in these screenshots are made-up examples.*
 
 ## Download
-Get the APK from the [latest release](https://github.com/pbl-rslozano/RateWatch/releases/latest) and open it on your phone. Android will ask you to allow installing apps from your browser or file manager.
+**[Download RateWatch 1.3.2](https://github.com/pbl-rslozano/RateWatch/raw/main/download/rsL-RateWatch-1.3.2-build20270101.apk)** (APK, 10 MB)
+
+Open the file on your phone. Android will ask you to allow installing apps from your browser or file manager.
 
 ## Features
 - **Rates:** follow your own list of pairs from 39 currencies, and press, hold and drag to reorder them.
